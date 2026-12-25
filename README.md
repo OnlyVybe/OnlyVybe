@@ -1,7 +1,7 @@
 <h1 align="center">ONLY · OnlyVybe</h1>
 
 <p align="center">
-  <strong>Building practical software, offline tools, and clear technical documentation.</strong>
+  <strong>ONLY — независимый разработчик практичных офлайн-инструментов, Android-приложений, автоматизации и руководств по цифровой приватности.</strong>
 </p>
 
 <p align="center">
@@ -21,6 +21,13 @@
 Hi, I'm **Onlyk** — independent developer behind **ONLY** (`OnlyVybe`).
 
 I build practical software tools, offline Android apps, automation scripts, and device-specific privacy guides. I value clean architecture, reproducible setup steps, and changes that can be safely reviewed or reversed.
+
+## 4 принципа качества ONLY
+
+1. **Offline-first & Privacy-first** — минимум разрешений и внешних зависимостей.
+2. **Завершённость важнее количества** — один доведённый релиз лучше пяти черновиков.
+3. **Честная документация** — открыто фиксировать ограничения, версии и риски.
+4. **Обратимость** — все изменения и инструкции можно проверить и откатить.
 
 ## Focus areas
 
